@@ -272,3 +272,11 @@ h2 {
   break-inside: avoid;
   margin: 10px;
 }
+.full-container {
+ margin-top: 20px;
+  
+}
+.air-container img{
+    object-fit: contain;
+
+}
